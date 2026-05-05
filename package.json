@@ -1,0 +1,15 @@
+{
+  "name": "kenya-airways-mpesa-backend",
+  "version": "1.0.0",
+  "description": "M-Pesa Daraja STK Push backend for Kenya Airways booking",
+  "main": "mpesa-backend.js",
+  "scripts": {
+    "start": "node mpesa-backend.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  }
+}
